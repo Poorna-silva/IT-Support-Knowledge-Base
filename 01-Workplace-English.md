@@ -14,3 +14,9 @@ Common professional English words used in daily IT support, emails, and intervie
 | **Outage** | A period when a service/system is down | *"There was a brief network **outage** this morning."* |
 | **Acknowledge** | Confirm that you received a message/request | *"I **acknowledged** the support ticket and started checking it."* |
 | **Credentials** | Username and password details | *"Please enter your login **credentials** to access the system."* |
+| **Tend (Tend to)** | Usually happen or behave in a certain way  | *"Older laptops **tend to** run slower when multiple apps are open."* |
+| **Seamlessly** | Smoothly and without any interruptions or errors | *"The new Wi-Fi network allows employees to roam **seamlessly** between floors."* |
+| **Consolidation** | Combining multiple separate things into a single unit or system  | *"Server **consolidation** helps companies reduce hardware costs and manage IT systems more easily."* |
+
+
+
