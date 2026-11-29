@@ -11,3 +11,11 @@ Core networking definitions from **Cisco Networking Basics**.
 | **Latency** | Time delay for data to travel from source to destination. |
 | **LAN** | Local Area Network — connects devices within a home or single office. |
 | **WAN** | Wide Area Network — connects multiple LANs across cities or countries. |
+| **SOHO**|  **Small Office / Home Office** — A small local network connecting a few computers and devices in a home or small business. |
+| **Actuator** | A device that receives a signal from a network/controller and performs a physical action (e.g., opening a smart door lock, turning a motor). |
+| **Volunteered Data** | Personal information that a user intentionally and willingly shares (e.g., filling out a registration form, posting on social media). |
+| **Observed Data** | Data automatically recorded by a system based on a user's actions or device activity (e.g., IP address, GPS location, browsing history). |
+| **Inferred Data** | Data derived by analyzing volunteered and observed data to predict user behavior, preferences, or profiles (e.g., targeted ads, credit scores). |
+
+
+
