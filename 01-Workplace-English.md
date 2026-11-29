@@ -17,6 +17,7 @@ Common professional English words used in daily IT support, emails, and intervie
 | **Tend (Tend to)** | Usually happen or behave in a certain way  | *"Older laptops **tend to** run slower when multiple apps are open."* |
 | **Seamlessly** | Smoothly and without any interruptions or errors | *"The new Wi-Fi network allows employees to roam **seamlessly** between floors."* |
 | **Consolidation** | Combining multiple separate things into a single unit or system  | *"Server **consolidation** helps companies reduce hardware costs and manage IT systems more easily."* |
+| **Abbreviation** | A shortened form of a word or phrase  | *"In networking, **LAN** is the **abbreviation** for Local Area Network."* |
 
 
 
